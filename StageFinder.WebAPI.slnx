@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="StageFinder.WebAPI/StageFinder.WebAPI.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="StageFinder.Domain/StageFinder.Domain.csproj" Id="a9ee002d-0205-43e2-ae97-0a236d32aa3f" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="StageFinder.Infrastructure/StageFinder.Infrastructure.csproj" Id="adf487cd-7abb-4fe9-900e-3bdb7b246538" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="StageFinder.Presentation/StageFinder.Presentation.csproj" Id="15a5a431-d260-4e20-93ac-9879d9a744f2" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="StageFinder.Tests/StageFinder.Tests.csproj" Id="3d321e03-576e-41a6-88e8-f644dbc106af" />
+  </Folder>
+</Solution>
